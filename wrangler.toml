@@ -6,3 +6,8 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"			#KV绑定名默认不可修改
 id = "8e3d649f7fbc4436bc82e51bd7bcb825"				#KV数据库id
+
+[observability.logs]
+enabled = true
+invocation_logs = true
+head_sampling_rate = 1
