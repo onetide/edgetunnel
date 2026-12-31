@@ -1,11 +1,12 @@
 name = "edgetunnel"
+account_id = "76f625b406b13e2b1647807542479981"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"			#KV绑定名默认不可修改
-id = "8e3d649f7fbc4436bc82e51bd7bcb825"				#KV数据库id
+id = "4f194b1351a2480ca63b593e021a174b"				#KV数据库id
 
 [observability.logs]
 enabled = true
